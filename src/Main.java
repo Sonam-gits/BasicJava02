@@ -1,3 +1,4 @@
+import javaquestions.com.basicjava.ArmstrongNumber;
 import javaquestions.com.basicjava.FibonacciNumbers;
 import javaquestions.com.basicjava.PelindromNumber;
 
@@ -9,7 +10,7 @@ public class Main{
         System.out.println("Enter the number?");
         int n=input.nextInt();
 //        FibonacciNumbers.PrintSeries(n);
-        PelindromNumber.CheckPelindromNumber(n);
-
+//        PelindromNumber.CheckPelindromNumber(n);
+//        ArmstrongNumber.checkArmstrongNumber(n);
     }
 }
