@@ -1,4 +1,5 @@
 import javaquestions.com.basicjava.ArmstrongNumber;
+import javaquestions.com.basicjava.CountOccurance;
 import javaquestions.com.basicjava.FibonacciNumbers;
 import javaquestions.com.basicjava.PelindromNumber;
 
@@ -12,5 +13,6 @@ public class Main{
 //        FibonacciNumbers.PrintSeries(n);
 //        PelindromNumber.CheckPelindromNumber(n);
 //        ArmstrongNumber.checkArmstrongNumber(n);
+        System.out.println(CountOccurance.countOccur(n));
     }
 }
