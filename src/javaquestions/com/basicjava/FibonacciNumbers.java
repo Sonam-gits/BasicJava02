@@ -9,7 +9,6 @@ public class FibonacciNumbers {
                 second=Third;
             }
         System.out.println("The fibonacci number at "+n+"is"+Third);
-            System.out.print("Aanjali");
 
     }
 }

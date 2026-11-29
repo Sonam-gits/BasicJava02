@@ -1,4 +1,5 @@
 import javaquestions.com.basicjava.FibonacciNumbers;
+import javaquestions.com.basicjava.PelindromNumber;
 
 import java.util.Scanner;
 
@@ -7,7 +8,8 @@ public class Main{
         Scanner input=new Scanner(System.in);
         System.out.println("Enter the number?");
         int n=input.nextInt();
-        FibonacciNumbers.PrintSeries(n);
+//        FibonacciNumbers.PrintSeries(n);
+        PelindromNumber.CheckPelindromNumber(n);
 
     }
 }
